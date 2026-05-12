@@ -1,0 +1,12 @@
+#include<iostream>
+using namespace std;
+class random{
+    public:
+    int x;
+    static int y;
+   static int z;
+   static int p;
+   const int s;
+   
+
+}

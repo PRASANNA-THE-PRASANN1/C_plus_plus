@@ -1,0 +1,8 @@
+git config --global user.email "emailyhalikho"
+ye use hota h email set krne k liye
+git config --global user.name "yhanamelikho"
+ye use hota h name set krne k liye
+ git config --global --edit
+ ye check krne k liye k apna name aur email ky dla hota.
+ Is file se bhr niklne k liye esc button dbakr :qw type kro
+ 
